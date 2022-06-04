@@ -131,8 +131,7 @@ void foo(int x) {
 }
 ```
 
-1. Show trouble window *(leader x x)*
-2. cppcheck works
+Show trouble window *(leader x x)*
 
 ### Formatter
 
@@ -149,5 +148,4 @@ IndentWidth: 2
 vi main.c
 ```
 
-1. Save or spacee f
-2. clang_fmt works.
+Save or space f
