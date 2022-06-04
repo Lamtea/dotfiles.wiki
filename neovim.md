@@ -1,4 +1,4 @@
-# Hello world by neovim
+# Hello world
 
 ## Checklist
 
