@@ -57,6 +57,25 @@
 
       ![image](https://user-images.githubusercontent.com/48638671/172027526-92ec1fca-b8e5-4c0f-b977-dcd61ff47fad.png)
 
+- Is **Debugger** working?
+  - Set Breakpoint
+
+    ![image](https://user-images.githubusercontent.com/48638671/172028708-b153ff1f-ff68-47d5-a418-7f3b3839bbcb.png)
+
+  - Stop at Breakpoint
+
+    ![image](https://user-images.githubusercontent.com/48638671/172028734-b20d6911-9873-43a8-9663-e64cbe9138fc.png)
+
+  - Shortcut Key
+    - F4: Disconnect
+    - F5: Continue
+    - F9: Set Breakpoint
+    - F10: Step over
+    - F11: Step into
+    - S-F11: Step out
+    - space u: Toggle show/close of dapui *(auto opening/closing)*
+    - See also: plugins/dap.lua
+
 ## C
 
 ### Settings
