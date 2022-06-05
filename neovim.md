@@ -2,9 +2,9 @@
 
 | Item | Wiki |
 |-------|-------|
-| Language Servers | [neovim Language Servers](https://github.com/Lamtea/dotfiles/wiki/neovim-Language-Servers) |
-| Checklist | [neovim Checklist](https://github.com/Lamtea/dotfiles/wiki/neovim-Checklist) |
-| C  | [neovim C](https://github.com/Lamtea/dotfiles/wiki/neovim-C) |
+| Language Servers | [neovim Language Servers](https://github.com/Lamtea/dotfiles/wiki/neovim-language-servers) |
+| Checklist | [neovim Checklist](https://github.com/Lamtea/dotfiles/wiki/neovim-checklist) |
+| C  | [neovim C](https://github.com/Lamtea/dotfiles/wiki/neovim-c) |
 | C++ | |
 | Rust | |
 | Go | |
