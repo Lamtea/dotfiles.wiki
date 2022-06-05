@@ -1,4 +1,6 @@
-### Settings
+# C
+
+## Settings
 
 | Category | Name |
 | ------------- | ------------- |
@@ -6,7 +8,7 @@
 | Linter | cppcheck |
 | Formatter | clang_fmt |
 
-### Compile
+## Compile
 
 ```bash
 mkdir hello-c
@@ -40,7 +42,7 @@ int main() {
 gcc -g -Wall main.c
 ```
 
-### Debug
+## Debug
 
 ```bash
 vi main.c
@@ -55,7 +57,7 @@ vi main.c
   5. F5: Continue
 3. Exit Debug
 
-### Linter
+## Linter
 
 ```bash
 vi bad.c
@@ -72,7 +74,7 @@ void foo(int x) {
 
 Show trouble window *(leader x x)*
 
-### Formatter
+## Formatter
 
 ```bash
 vi .clang-format
