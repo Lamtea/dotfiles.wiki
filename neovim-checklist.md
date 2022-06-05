@@ -1,5 +1,3 @@
-# neovim Checklist
-
 - Is **LSP** working?
   - Run `:LspInfo` on neovim
 
