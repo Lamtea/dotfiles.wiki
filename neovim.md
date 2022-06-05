@@ -1,9 +1,15 @@
-# Hello world
+# Introduction
 
 | Item | Wiki |
 |-------|-------|
+| Plugins | [neovim Plugins](https://github.com/stars/Lamtea/lists/neovim-plugins) |
 | Language Servers | [neovim Language Servers](https://github.com/Lamtea/dotfiles/wiki/neovim-language-servers) |
 | Checklist | [neovim Checklist](https://github.com/Lamtea/dotfiles/wiki/neovim-checklist) |
+
+# Hello world
+
+| Language | Wiki |
+|--------------|-------|
 | C  | [neovim C](https://github.com/Lamtea/dotfiles/wiki/neovim-c) |
 | C++ | |
 | Rust | |
