@@ -40,7 +40,7 @@ int main() {
 gcc -g -Wall main.c
 ```
 
-## Debug
+# Debug
 
 ```bash
 vi main.c
