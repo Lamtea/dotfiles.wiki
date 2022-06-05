@@ -1,1 +1,1 @@
-# Home
+- [neovim](https://github.com/Lamtea/dotfiles/wiki/neovim)
