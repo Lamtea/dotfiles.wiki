@@ -71,3 +71,6 @@
     - `S-F11`: Step out
     - `space u`: Toggle show/close of dapui *(auto opening/closing)*
     - See also: **[plugins/dap.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/dap.lua)**
+
+- There may be language settings for each file type
+  - See also: **[ftplugin](https://github.com/Lamtea/dotfiles/tree/main/.config/nvim/ftplugin)**
