@@ -1,4 +1,4 @@
-- Is **Langeage Server** working?
+- Is **Language Server** working?
   - Run `:LspInfo` on neovim
 
     ![image](https://user-images.githubusercontent.com/48638671/172024692-2a6057ca-8e30-4971-a4d5-aeda5f49dce3.png)
