@@ -1,7 +1,7 @@
 # Settings
 
 | Category | Name |
-| ------------- | ------------- |
+| ------------ | -------- |
 | LSP | clangd |
 | Linter | cppcheck |
 | Formatter | clang_fmt |
