@@ -19,6 +19,12 @@ cd hello-rust
 RUSTFLAGS=-g cargo build
 ```
 
+```bash
+# Optional
+# Build and Run
+cargo run
+```
+
 # Debug
 
 ```bash
