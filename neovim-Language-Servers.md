@@ -1,4 +1,4 @@
-There are also plugins that setup lsp on their own, such as rust-tools.nvim, nvim-jdtls.
+There are also plugins that setup lsp on their own, such as [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim), [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
 
 (in which case uninstall the lsp from lsp-installer)
 
