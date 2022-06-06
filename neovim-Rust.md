@@ -16,13 +16,16 @@ rustup component add rustfmt
 ```bash
 cargo new hello-rust
 cd hello-rust
-RUSTFLAGS=-g cargo build
 ```
 
 ```bash
 # Optional
 # Build and Run
 cargo run
+```
+
+```bash
+RUSTFLAGS=-g cargo build
 ```
 
 # Debug
