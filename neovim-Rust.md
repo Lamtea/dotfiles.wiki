@@ -2,7 +2,8 @@
 
 | Category | Name |
 | ------------ | -------- |
-| LSP | rust_analyzer |
+| Langeage Server | rust_analyzer |
+| Debugger | lldb-vscode(lldb) |
 | Linter | rust_analyzer(clippy) |
 | Formatter | rust_analyzer(rustfmt) |
 
