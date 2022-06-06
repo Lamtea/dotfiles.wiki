@@ -12,7 +12,7 @@ rustup component add clippy
 rustup component add rustfmt
 ```
 
-# Compile
+# Compiling
 
 ```bash
 cargo new hello-rust
@@ -29,7 +29,7 @@ cargo run
 cargo build
 ```
 
-# Debug
+# Debugging
 
 ```bash
 vi src/main.rs
@@ -43,7 +43,7 @@ vi src/main.rs
 6. `F5`: Continue
 7. Exit Debug
 
-# Linter
+# Linting
 
 ```bash
 vi src/main.rs
@@ -71,7 +71,7 @@ Linter can change settings (e.g. add ` .clippy.toml`).
 
 See Also : **[rust-clippy - Configuration](https://github.com/rust-lang/rust-clippy#configuration)**
 
-# Formatter
+# Formatting
 
 ```bash
 vi .rustfmt.toml
