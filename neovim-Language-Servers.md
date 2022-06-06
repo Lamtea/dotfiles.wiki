@@ -12,6 +12,7 @@ There are also plugins that setup lsp on their own, such as rust-tools.nvim, nvi
 - dartls
 - dockerls
 - emmet_ls
+- golangci_lint_ls (go)
 - gopls (go)
 - graphql
 - hls (haskell)
