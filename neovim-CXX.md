@@ -57,7 +57,7 @@ vi main.cpp
 6. `F5`: Continue
 7. Exit Debug
 
-# Linter
+# Linting
 
 ```bash
 vi bad.cpp
@@ -78,7 +78,7 @@ Linter can change settings by your own custom .cfg file.
 
 See Also : **[cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file)**
 
-# Formatter
+# Formatting
 
 ```bash
 vi .clang-format
