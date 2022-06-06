@@ -25,7 +25,7 @@ cargo run
 ```
 
 ```bash
-RUSTFLAGS=-g cargo build
+cargo build
 ```
 
 # Debug
@@ -58,6 +58,18 @@ fn main() {
 
 Show the trouble window *(`leader x x`)*.
 
+```bash
+# Optional
+# Also Runnable on the command line
+cargo clippy
+# And fix
+# cargo clippy --fix
+```
+
+Linter can change settings (e.g. add ` .clippy.toml`).
+
+See Also : **[Configuration](https://github.com/rust-lang/rust-clippy#configuration)**
+
 # Formatter
 
 ```bash
@@ -76,4 +88,4 @@ vi src/main.rs
 
 # Additional Information
 
-See Also: [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)
+See Also: **[rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)**
