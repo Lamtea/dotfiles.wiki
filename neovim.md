@@ -11,8 +11,8 @@
 | Language | Wiki |
 |--------------|-------|
 | C  | [neovim C](https://github.com/Lamtea/dotfiles/wiki/neovim-c) |
-| C++ | |
-| Rust | |
+| C++ | [neovim C++](https://github.com/Lamtea/dotfiles/wiki/neovim-cxx) |
+| Rust | [neovim Rust](https://github.com/Lamtea/dotfiles/wiki/neovim-rust) |
 | Go | |
 | Haskell | |
 | Java | |
