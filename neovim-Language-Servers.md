@@ -1,6 +1,6 @@
 There are also plugins that setup lsp on their own, such as [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim), [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
 
-(in which case uninstall the lsp from lsp-installer)
+(in which case uninstall the lsp from [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer))
 
 - asm_lsp (assembly-gas, assembly-nasm, assembly-go)
 - awk_ls
