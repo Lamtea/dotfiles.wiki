@@ -44,7 +44,7 @@ go run ./main.go
 
 # Debug
 
-This sample use **[nvim-dap-go](https://github.com/leoluz/nvim-dap-go)** plugin.
+This sample use **[nvim-dap-go](https://github.com/leoluz/nvim-dap-go)**.
 
 ```bash
 vi main.go
@@ -88,13 +88,13 @@ golangci-lint run
 
 Linter can change settings (e.g. add `.golangci.yml`).
 
-See Also : **[Configuration](https://golangci-lint.run/usage/configuration/)**
+See Also : **[golangcl-lint - Configuration](https://golangci-lint.run/usage/configuration/)**
 
 # Formatter
 
 **gofmt** is no configuration options.
 
-See: **[GitHub - golang/go](https://github.com/golang/go/issues/40028)**
+See: **[GitHub - golang/go issue](https://github.com/golang/go/issues/40028)**
 
 # Additional Information
 
