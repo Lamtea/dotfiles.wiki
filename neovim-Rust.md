@@ -68,7 +68,7 @@ cargo clippy
 
 Linter can change settings (e.g. add ` .clippy.toml`).
 
-See Also : **[Configuration](https://github.com/rust-lang/rust-clippy#configuration)**
+See Also : **[rust-clippy - Configuration](https://github.com/rust-lang/rust-clippy#configuration)**
 
 # Formatter
 
