@@ -7,7 +7,7 @@
 | Linter | null-ls(cppcheck) |
 | Formatter | null-ls(clang-format) |
 
-# Compile
+# Compiling
 
 ```bash
 mkdir hello-c
@@ -41,7 +41,7 @@ int main() {
 gcc -g -Wall main.c
 ```
 
-# Debug
+# Debugging
 
 ```bash
 vi main.c
