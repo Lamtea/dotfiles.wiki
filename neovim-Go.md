@@ -14,7 +14,7 @@ asdf local golang <your version>
 asdf local golangci-lint <your version>
 ```
 
-# Compile
+# Compiling
 
 ```bash
 go mod init hello-go
@@ -43,7 +43,7 @@ go build
 go run ./main.go
 ```
 
-# Debug
+# Debugging
 
 This sample use **[nvim-dap-go](https://github.com/leoluz/nvim-dap-go)**.
 
@@ -59,7 +59,7 @@ vi main.go
 6. `F5`: Continue
 7. Exit Debug
 
-# Linter
+# Linting
 
 ```bash
 vi main.go
@@ -91,7 +91,7 @@ Linter can change settings (e.g. add `.golangci.yml`).
 
 See Also : **[golangcl-lint - Configuration](https://golangci-lint.run/usage/configuration/)**
 
-# Formatter
+# Formatting
 
 **gofmt** is no configuration options.
 
