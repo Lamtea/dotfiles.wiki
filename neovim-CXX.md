@@ -73,6 +73,10 @@ void foo(int x) {
 
 Show the trouble window *(`leader x x`)*.
 
+Linter can change settings by your own custom .cfg file.
+
+See Also : **[cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file)**
+
 # Formatter
 
 ```bash
