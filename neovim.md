@@ -16,7 +16,7 @@
 | C  | [neovim C](https://github.com/Lamtea/dotfiles/wiki/neovim-c) |
 | C++ | [neovim C++](https://github.com/Lamtea/dotfiles/wiki/neovim-cxx) |
 | Rust | [neovim Rust](https://github.com/Lamtea/dotfiles/wiki/neovim-rust) |
-| Go | |
+| Go | [neovim Go](https://github.com/Lamtea/dotfiles/wiki/neovim-go) |
 | Haskell | |
 | Java | |
 | Java Spring Boot | |
