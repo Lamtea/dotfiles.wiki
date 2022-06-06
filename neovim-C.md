@@ -3,8 +3,8 @@
 | Category | Name |
 | ------------ | -------- |
 | LSP | clangd |
-| Linter | cppcheck |
-| Formatter | clang_fmt |
+| Linter | null-ls(cppcheck) |
+| Formatter | null-ls(clang_fmt) |
 
 # Compile
 
@@ -31,8 +31,8 @@ vi main.c
 #include <stdio.h>
 
 int main() {
-  printf("Hello World\n");
-  return 0;
+    printf("Hello World\n");
+    return 0;
 }
 ```
 
@@ -46,14 +46,13 @@ gcc -g -Wall main.c
 vi main.c
 ```
 
-1. F9: Set Breakpoint
-2. F5: Start Debug
-  1. Input `a.out`
-  2. <CR>: Confirm
-  3.  Stop at Breakpoint
-  4. F10: Step over
-  5. F5: Continue
-3. Exit Debug
+1. `F9`: Set Breakpoint
+2. `F5`: Start Debug
+3. Input `a.out`
+4.  Stop at Breakpoint
+5. `F10`: Step over
+6. `F5`: Continue
+7. Exit Debug
 
 # Linter
 
@@ -70,7 +69,7 @@ void foo(int x) {
 }
 ```
 
-Show trouble window *(leader x x)*
+Show the trouble window *(`leader x x`)*.
 
 # Formatter
 
@@ -87,4 +86,4 @@ IndentWidth: 2
 vi main.c
 ```
 
-Save or space f
+`:w` or `space f`.
