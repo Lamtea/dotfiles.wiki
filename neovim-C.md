@@ -3,6 +3,7 @@
 | Category | Name |
 | ------------ | -------- |
 | LSP | clangd |
+| Debugger | lldb-vscode(lldb) |
 | Linter | null-ls(cppcheck) |
 | Formatter | null-ls(clang-format) |
 
