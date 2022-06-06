@@ -4,7 +4,7 @@
 | ------------ | -------- |
 | LSP | clangd |
 | Linter | null-ls(cppcheck) |
-| Formatter | null-ls(clang_fmt) |
+| Formatter | null-ls(clang-format) |
 
 # Compile
 
