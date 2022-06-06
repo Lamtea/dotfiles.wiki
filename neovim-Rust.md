@@ -65,6 +65,6 @@ vi src/main.rs
 
 `:w` or `space f`.
 
-# More Information
+# Additional Information
 
 See Also: [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)
