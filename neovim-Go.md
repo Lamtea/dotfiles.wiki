@@ -2,7 +2,8 @@
 
 | Category | Name |
 | ------------ | -------- |
-| LSP | gopls |
+| Language Server | gopls |
+| Debugger | delve |
 | Linter | golangci_lint_ls |
 | Formatter | gopls(gofmt) |
 
