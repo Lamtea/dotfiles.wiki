@@ -4,9 +4,9 @@
     ![image](https://user-images.githubusercontent.com/48638671/172024692-2a6057ca-8e30-4971-a4d5-aeda5f49dce3.png)
 
     - **Your installed LS** should be working *(works with a specific file type)*
-      - See also: **plugins/lsp.lua**
+      - See also: **[plugins/lsp.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/lsp.lua)**
     - **null-ls** act as local Linter or Formatter *(works with all file types)*
-      - See also: **plugins/null-ls.lua**
+      - See also: **[plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua)**
     - `ESC`: Close
   - Short cut key *(good to look for with WhichKey. e.g. press the `space` or `g` or `leader` key only once)*
 
@@ -21,7 +21,7 @@
     - `leader l r`: Find references of symbol on cursor *(telescope)*
       - `CR`: Confirm
       - `ESC`: Close
-      - See also: **plugins/fzf.lua**
+      - See also: **[plugins/fzf.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/fzf.lua)**
 - Is **Completion** and **Snippet** working?
 
   ![image](https://user-images.githubusercontent.com/48638671/172025962-c66a6833-4c65-4395-b522-9521e7a18bff.png)
@@ -29,7 +29,7 @@
   - `TAB`, `S-TAB`, `C-n`, `C-p`: Select next/prev item
   - `CR`: Confirm
   - `C-e`: Close
-  - See also: **plugins/completion.lua**
+  - See also: **[plugins/completion.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/completion.lua)**
 - Is **Linter** working?
   - Write bad code
 
@@ -70,4 +70,4 @@
     - `F11`: Step into
     - `S-F11`: Step out
     - `space u`: Toggle show/close of dapui *(auto opening/closing)*
-    - See also: **plugins/dap.lua**
+    - See also: **[plugins/dap.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/dap.lua)**
