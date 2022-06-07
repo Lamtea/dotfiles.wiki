@@ -25,14 +25,14 @@ cargo build
 
 ```bash
 # Optional
-# Build and Run
-cargo run
+# Run
+./target/debug/hello-rust
 ```
 
 ```bash
 # Optional
-# Run
-./target/debug/hello-rust
+# Build and Run
+cargo run
 ```
 
 # Debugging
