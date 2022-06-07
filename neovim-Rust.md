@@ -61,7 +61,7 @@ Show the trouble window *(`leader x x`)*.
 
 ```bash
 # Optional
-# Also Runnable on the command line
+# Also runnable on the command line
 cargo clippy
 # And fix
 # cargo clippy --fix
