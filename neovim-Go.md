@@ -17,6 +17,8 @@ asdf local golangci-lint <your version>
 # Compiling
 
 ```bash
+mkdir hello-go
+cd hello-go
 go mod init hello-go
 vi main.go
 ```
