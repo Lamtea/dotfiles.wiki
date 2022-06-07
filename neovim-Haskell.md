@@ -38,6 +38,11 @@ ghc main.hs
 ./main
 ```
 
+```bash
+# Optional
+# Build and Run (build files aren't output)
+runghc main.hs
+
 # Debugging
 
 ```bash
