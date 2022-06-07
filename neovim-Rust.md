@@ -20,13 +20,19 @@ cd hello-rust
 ```
 
 ```bash
+cargo build
+```
+
+```bash
 # Optional
 # Build and Run
 cargo run
 ```
 
 ```bash
-cargo build
+# Optional
+# Run
+./target/debug/hello-rust
 ```
 
 # Debugging
@@ -63,8 +69,8 @@ Show the trouble window *(`leader x x`)*.
 # Optional
 # Also runnable on the command line
 cargo clippy
-# And fix
-# cargo clippy --fix
+# And fix as much as possible
+cargo clippy --fix
 ```
 
 Linter can change settings (e.g. add ` .clippy.toml`).
@@ -86,6 +92,14 @@ vi src/main.rs
 ```
 
 `:w` or `space f`.
+
+```bash
+# Optional
+# Also runnable on the command line
+rustfmt src/main.rs
+```
+
+See Also : **[rustfmt - Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt)**
 
 # Additional Information
 
