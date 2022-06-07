@@ -37,11 +37,13 @@ func main() {
 # Optional
 # Build
 go build
+# Run
+./hello-go
 ```
 
 ```bash
 # Optional
-# Build and Run (Build files aren't output)
+# Build and Run (build files aren't output)
 go run ./main.go
 ```
 
@@ -85,7 +87,7 @@ Show the trouble window *(`leader x x`)*.
 
 ```bash
 # Optional
-# Also Runnable on the command line
+# Also runnable on the command line
 golangci-lint run
 ```
 
@@ -97,7 +99,7 @@ See Also : **[golangcl-lint - Configuration](https://golangci-lint.run/usage/con
 
 **gofmt** is no configuration options.
 
-See: **[GitHub - golang/go issue](https://github.com/golang/go/issues/40028)**
+See: **[GitHub - go issue](https://github.com/golang/go/issues/40028)**
 
 # Additional Information
 
