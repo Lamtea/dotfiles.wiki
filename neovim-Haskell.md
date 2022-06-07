@@ -4,7 +4,7 @@
 | ------------ | -------- |
 | Language Server | hls |
 | Debugger | haskell-debug-adapter, haskell-dap, ghci-dap |
-| Linter | hls(hlint) |
+| Linter | hls(hlint), apply-refact |
 | Formatter | hls(fourmolu) |
 
 **ghc** and **hls** must match the version that works.
