@@ -42,6 +42,7 @@ ghc main.hs
 # Optional
 # Build and Run (build files aren't output)
 runghc main.hs
+```
 
 # Debugging
 
