@@ -96,7 +96,7 @@ vi src/main.rs
 ```bash
 # Optional
 # Also runnable on the command line
-rustfmt src/main.rs
+cargo fmt
 ```
 
 See Also : **[rustfmt - Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt)**
