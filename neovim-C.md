@@ -41,6 +41,12 @@ int main() {
 gcc -g -Wall main.c
 ```
 
+```bash
+# Optional
+# Run
+./a.out
+```
+
 # Debugging
 
 ```bash
@@ -72,6 +78,12 @@ void foo(int x) {
 
 Show the trouble window *(`leader x x`)*.
 
+```bash
+# Optional
+# Also runnable on the command line
+cppcheck --enable=all bad.c
+```
+
 Linter can change settings by your own custom .cfg file.
 
 See Also : **[cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file)**
@@ -92,3 +104,11 @@ vi main.c
 ```
 
 `:w` or `space f`.
+
+```bash
+# Optional
+# Also runnable on the command line
+clang-format -i main.c
+```
+
+See Also : **[clang - Clang-Format Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)**
