@@ -89,7 +89,7 @@ Show the trouble window *(`leader x x`)*.
 golangci-lint run
 ```
 
-Linter can change settings (e.g. add `.golangci.yml`).
+Linter can change settings (e.g. add `.golangci.yaml`).
 
 See Also : **[golangcl-lint - Configuration](https://golangci-lint.run/usage/configuration/)**
 
