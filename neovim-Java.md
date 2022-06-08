@@ -145,6 +145,6 @@ gradle build
   its type int is not compatible with its collection's type argument Short
 ```
 
-See: [gradle-errorprone-plugin](https://github.com/tbroyer/gradle-errorprone-plugin)
+See: **[gradle-errorprone-plugin](https://github.com/tbroyer/gradle-errorprone-plugin)**.
 
-See also: [error-prone](https://github.com/google/error-prone)
+See also: **[error-prone](https://github.com/google/error-prone)**.
