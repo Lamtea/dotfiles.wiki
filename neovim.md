@@ -19,7 +19,7 @@
 | Go | [neovim Go](https://github.com/Lamtea/dotfiles/wiki/neovim-go) |
 | Haskell | [neovim Haskell](https://github.com/Lamtea/dotfiles/wiki/neovim-haskell) |
 | Java | [neovim Java](https://github.com/Lamtea/dotfiles/wiki/neovim-java) |
-| Java Spring Boot | |
+| Java Spring Boot | [neovim Java Spring Boot](https://github.com/Lamtea/dotfiles/wiki/neovim-java-spring-boot) |
 | C# | |
 | Python | |
 | Python Poetry | |
