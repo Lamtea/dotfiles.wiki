@@ -109,11 +109,11 @@ vi app/build.gradle
 ```groovy
 plugins {
   …
-  id("net.ltgt.errorprone") version "2.0.2" # Add
+  id("net.ltgt.errorprone") version "2.0.2" /* Add */
 }
 dependencies {
   …
-  errorprone("com.google.errorprone:error_prone_core:2+") # Add
+  errorprone("com.google.errorprone:error_prone_core:2+")  /* Add */
 }
 ```
 
