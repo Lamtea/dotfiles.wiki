@@ -19,8 +19,6 @@ There are also plugins that setup lsp on their own, such as [rust-tools.nvim](ht
 - html
 - intelephense (php)
 - jsonls
-- julials
-- kotlin_language_server
 - lemminx (xml)
 - omnisharp (c#)
 - prismals
