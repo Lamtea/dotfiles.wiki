@@ -29,6 +29,8 @@ dotnet run
 
 # Debugging
 
+## Default configuration
+
 ```bash
 vi Program.cs
 ```
@@ -39,6 +41,47 @@ vi Program.cs
 4.  Stop at Breakpoint
 5. `F10`: Step over
 6. Exit Debug
+
+## launch.json
+
+**launch.json** is possible to make it by opening a directory in VSCode
+
+```bash
+mkdir .vscode
+vi .vscode/launch.json
+```
+
+```json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Core Launch (console)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/bin/Debug/net6.0/hello-cs.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    }
+  ]
+}
+```
+
+```bash
+vi Program.cs
+```
+
+1. `F9`: Set Breakpoint
+2. `leader d c`: Show configurations
+3. Input `coreclr: .NET Core Launch (console)`
+4.  Stop at Breakpoint
+5. `F10`: Step over
+6. Exit Debug
+
+(`F6` : Run with the last configuration)
 
 # Linting
 
