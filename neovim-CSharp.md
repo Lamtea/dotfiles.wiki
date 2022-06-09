@@ -93,6 +93,10 @@ indent_size = 2
 indent_style = space
 ```
 
+```bash
+vi Bad.cs
+```
+
 `:w` or `space f`.
 
 ```bash
