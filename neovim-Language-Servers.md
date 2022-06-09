@@ -20,6 +20,7 @@ List of Language Server I use.
 - intelephense (php)
 - jsonls
 - lemminx (xml)
+- marksman (markdown)
 - omnisharp (c#)
 - prismals
 - pyright (python)
@@ -30,7 +31,6 @@ List of Language Server I use.
 - tsserver (typescript, javascript)
 - vuels
 - yamlls
-- zk (markdown)
 
 There are also plugins that setup lsp on their own, such as
 [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim),
