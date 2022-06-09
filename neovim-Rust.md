@@ -1,18 +1,20 @@
-# Settings
+# neovim Rust
 
-| Category | Name |
-| ------------ | -------- |
-| Language Server | rust_analyzer |
-| Debugger | lldb-vscode(lldb) |
-| Linter | rust_analyzer(clippy) |
-| Formatter | rust_analyzer(rustfmt) |
+## Settings
+
+| Category        | Name                   |
+| --------------- | ---------------------- |
+| Language Server | rust_analyzer          |
+| Debugger        | lldb-vscode(lldb)      |
+| Linter          | rust_analyzer(clippy)  |
+| Formatter       | rust_analyzer(rustfmt) |
 
 ```bash
 rustup component add clippy
 rustup component add rustfmt
 ```
 
-# Compiling
+## Compiling
 
 ```bash
 cargo new hello-rust
@@ -35,7 +37,7 @@ cargo build
 cargo run
 ```
 
-# Debugging
+## Debugging
 
 ```bash
 vi src/main.rs
@@ -44,12 +46,12 @@ vi src/main.rs
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
 3. Input `target/debug/hello-rust`
-4.  Stop at Breakpoint
+4. Stop at Breakpoint
 5. `F10`: Step over
 6. `F5`: Continue
 7. Exit Debug
 
-# Linting
+## Linting
 
 ```bash
 vi src/main.rs
@@ -63,7 +65,7 @@ fn main() {
 }
 ```
 
-Show the trouble window *(`leader x x`)*.
+Show the trouble window _(`leader x x`)_.
 
 ```bash
 # Optional
@@ -73,11 +75,11 @@ cargo clippy
 cargo clippy --fix
 ```
 
-Linter can change settings (e.g. add ` .clippy.toml`).
+Linter can change settings (e.g. add `.clippy.toml`).
 
 See Also : **[rust-clippy - Configuration](https://github.com/rust-lang/rust-clippy#configuration)**
 
-# Formatting
+## Formatting
 
 ```bash
 vi .rustfmt.toml
@@ -101,6 +103,6 @@ cargo fmt
 
 See Also : **[rustfmt - Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt)**
 
-# Additional Information
+## Additional Information
 
 See Also: **[rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)**

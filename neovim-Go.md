@@ -1,11 +1,13 @@
-# Settings
+# neovim Go
 
-| Category | Name |
-| ------------ | -------- |
-| Language Server | gopls |
-| Debugger | delve |
-| Linter | golangci_lint_ls |
-| Formatter | gopls(gofmt) |
+## Settings
+
+| Category        | Name             |
+| --------------- | ---------------- |
+| Language Server | gopls            |
+| Debugger        | delve            |
+| Linter          | golangci_lint_ls |
+| Formatter       | gopls(gofmt)     |
 
 ```bash
 # Optional
@@ -14,7 +16,7 @@ asdf local golang <your version>
 asdf local golangci-lint <your version>
 ```
 
-# Compiling
+## Compiling
 
 ```bash
 mkdir hello-go
@@ -29,7 +31,7 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Printf("Hello World.\n")
+    fmt.Printf("Hello World.\n")
 }
 ```
 
@@ -47,7 +49,7 @@ go build
 go run ./main.go
 ```
 
-# Debugging
+## Debugging
 
 This sample use **[nvim-dap-go](https://github.com/leoluz/nvim-dap-go)**.
 
@@ -58,12 +60,12 @@ vi main.go
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
 3. Select `Debug`
-4.  Stop at Breakpoint
+4. Stop at Breakpoint
 5. `F10`: Step over
 6. `F5`: Continue
 7. Exit Debug
 
-# Linting
+## Linting
 
 ```bash
 vi main.go
@@ -75,15 +77,15 @@ package main
 import "fmt"
 
 func hoge() {
-	return
+    return
 }
 
 func main() {
-	fmt.Printf("Hello World.\n")
+    fmt.Printf("Hello World.\n")
 }
 ```
 
-Show the trouble window *(`leader x x`)*.
+Show the trouble window _(`leader x x`)_.
 
 ```bash
 # Optional
@@ -95,12 +97,12 @@ Linter can change settings (e.g. add `.golangci.yaml`).
 
 See Also : **[golangcl-lint - Configuration](https://golangci-lint.run/usage/configuration/)**
 
-# Formatting
+## Formatting
 
 **gofmt** is no configuration options.
 
 See: **[GitHub - go issue](https://github.com/golang/go/issues/40028)**
 
-# Additional Information
+## Additional Information
 
 See Also: **[go.nvim](https://github.com/ray-x/go.nvim)**

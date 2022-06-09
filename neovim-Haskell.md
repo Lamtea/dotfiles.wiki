@@ -1,11 +1,13 @@
-# Settings
+# neovim Haskell
 
-| Category | Name |
-| ------------ | -------- |
-| Language Server | hls |
-| Debugger | haskell-debug-adapter, haskell-dap, ghci-dap |
-| Linter | hls(hlint), hlint(apply-refact) |
-| Formatter | hls(fourmolu) |
+## Settings
+
+| Category        | Name                                         |
+| --------------- | -------------------------------------------- |
+| Language Server | hls                                          |
+| Debugger        | haskell-debug-adapter, haskell-dap, ghci-dap |
+| Linter          | hls(hlint), hlint(apply-refact)              |
+| Formatter       | hls(fourmolu)                                |
 
 **ghc** and **hls** must match the version that works.
 
@@ -18,7 +20,7 @@ ghcup set stack <your version> # usually the latest is fine
 stack install haskell-dap ghci-dap haskell-debug-adapter hlint apply-refact fourmolu
 ```
 
-# Compiling
+## Compiling
 
 ```bash
 mkdir hello-haskell
@@ -44,7 +46,7 @@ ghc main.hs
 runghc main.hs
 ```
 
-# Debugging
+## Debugging
 
 ```bash
 vi main.hs
@@ -52,11 +54,11 @@ vi main.hs
 
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
-3.  Stop at Breakpoint
+3. Stop at Breakpoint
 4. `F10`: Step over
 5. Exit Debug
 
-# Linting
+## Linting
 
 ```bash
 vi bad.hs
@@ -69,7 +71,7 @@ hoge = do
     putStrLn "hoge"
 ```
 
-Show the trouble window *(`leader x x`)*.
+Show the trouble window _(`leader x x`)_.
 
 ```bash
 # Optional
@@ -83,7 +85,7 @@ Linter can change settings (e.g. add `.hlint.yaml`).
 
 See Also : **[hlint - Customizing the hints](https://github.com/ndmitchell/hlint/blob/master/README.md#customizing-the-hints)**
 
-# Formatting
+## Formatting
 
 ```bash
 vi fourmolu.yaml

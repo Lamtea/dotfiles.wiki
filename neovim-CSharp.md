@@ -1,11 +1,13 @@
-# Settings
+# neovim CSharp
 
-| Category | Name |
-| ------------ | -------- |
-| Language Server | omnisharp |
-| Debugger | netcoredbg |
-| Linter | omnisharp(roslyn-analyzers) |
-| Formatter | omnisharp(dotnet-format) |
+## Settings
+
+| Category        | Name                        |
+| --------------- | --------------------------- |
+| Language Server | omnisharp                   |
+| Debugger        | netcoredbg                  |
+| Linter          | omnisharp(roslyn-analyzers) |
+| Formatter       | omnisharp(dotnet-format)    |
 
 ```bash
 # Optional
@@ -13,7 +15,7 @@
 asdf local dotnet-core <your version>
 ```
 
-# Compiling
+## Compiling
 
 ```bash
 dotnet new console hello-cs
@@ -27,9 +29,9 @@ dotnet build
 dotnet run
 ```
 
-# Debugging
+## Debugging
 
-## Default configuration
+### Default configuration
 
 ```bash
 vi Program.cs
@@ -38,11 +40,11 @@ vi Program.cs
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
 3. Input `net6.0/hello-cs.dll`
-4.  Stop at Breakpoint
+4. Stop at Breakpoint
 5. `F10`: Step over
 6. Exit Debug
 
-## launch.json
+### launch.json
 
 **launch.json** is possible to make it by opening a directory in VSCode
 
@@ -77,13 +79,13 @@ vi Program.cs
 1. `F9`: Set Breakpoint
 2. `leader d c`: Show configurations
 3. Input `coreclr: .NET Core Launch (console)`
-4.  Stop at Breakpoint
+4. Stop at Breakpoint
 5. `F10`: Step over
 6. Exit Debug
 
 (`F6` : Run with the last configuration)
 
-# Linting
+## Linting
 
 Unlike **VSCode**, Linter and Formatter will not work without this setting.
 
@@ -116,15 +118,15 @@ public class Bad
 }
 ```
 
-Show the trouble window *(`leader x x`)*.
+Show the trouble window _(`leader x x`)_.
 
 See: **[omnisharp-roslyn - Configuration](https://github.com/OmniSharp/omnisharp-roslyn#configuration)**.
 
-See  also: **[roslyn-analyzers](https://github.com/dotnet/roslyn-analyzers)**.
+See also: **[roslyn-analyzers](https://github.com/dotnet/roslyn-analyzers)**.
 
 See also: **[Microsoft - Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview)**.
 
-# Formatting
+## Formatting
 
 ```bash
 vi .editorconfig
@@ -152,6 +154,6 @@ See: **[Microsoft - editorconfig](https://docs.microsoft.com/en-us/dotnet/fundam
 
 See also: **[Roslyn team's editorconfig](https://github.com/dotnet/roslyn/blob/main/.editorconfig)**.
 
-# Additional Information
+## Additional Information
 
 See: [StyleCopAnalyzers](https://github.com/DotNetAnalyzers/StyleCopAnalyzers)

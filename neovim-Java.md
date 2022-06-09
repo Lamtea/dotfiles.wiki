@@ -1,20 +1,22 @@
-# Settings
+# neovim Java
+
+## Settings
 
 This sample use **[nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls)**.
 
-| Category | Name |
-| ------------ | -------- |
-| Language Server | eclipse.jdt.ls |
-| Debugger | eclipse.jdt.ls |
-| Linter | gradle-errorprone-plugin |
-| Formatter | null-ls(google-java-format) |
+| Category        | Name                        |
+| --------------- | --------------------------- |
+| Language Server | eclipse.jdt.ls              |
+| Debugger        | eclipse.jdt.ls              |
+| Linter          | gradle-errorprone-plugin    |
+| Formatter       | null-ls(google-java-format) |
 
 ```bash
 # Optional
 sudo archlinux-java set <your version>
 ```
 
-# Compiling
+## Compiling
 
 ```bash
 mkdir hello-java
@@ -49,7 +51,8 @@ gradle init
     2: Kotlin
     Enter selection (default: Groovy) [1..2]
 
-    Generate build using new APIs and behavior (some features may change in the next minor release)? (default: no) [yes, no]
+    Generate build using new APIs and behavior (some features may change in the next minor release)?
+    (default: no) [yes, no]
     Select test framework:
     1: JUnit 4
     2: TestNG
@@ -69,7 +72,7 @@ gradle build
 gradle run
 ```
 
-# Debugging
+## Debugging
 
 ```bash
 vi app/src/main/java/hello/java/App.java
@@ -84,7 +87,7 @@ vi app/src/main/java/hello/java/App.java
 7. `F5`: Continue
 8. Exit Debug
 
-# Formatting
+## Formatting
 
 **google-java-format** performs formatting in **[Google Java Style Guilde](https://google.github.io/styleguide/javaguide.html)**.
 
@@ -100,7 +103,7 @@ google-java-format -i app/src/main/java/hello/java/App.java
 google-java-format -i -a app/src/main/java/hello/java/App.java
 ```
 
-# Linting
+## Linting
 
 ```bash
 vi app/build.gradle

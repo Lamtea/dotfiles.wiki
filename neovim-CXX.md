@@ -1,13 +1,15 @@
-# Settings
+# neovim C++
 
-| Category | Name |
-| ------------ | -------- |
-| Language Server | clangd |
-| Debugger | lldb-vscode(lldb) |
-| Linter | null-ls(cppcheck) |
-| Formatter | null-ls(clang-format) |
+## Settings
 
-# Compiling
+| Category        | Name                  |
+| --------------- | --------------------- |
+| Language Server | clangd                |
+| Debugger        | lldb-vscode(lldb)     |
+| Linter          | null-ls(cppcheck)     |
+| Formatter       | null-ls(clang-format) |
+
+## Compiling
 
 ```bash
 mkdir hello-cpp
@@ -49,7 +51,7 @@ g++ -g -Wall main.cpp
 ./a.out
 ```
 
-# Debugging
+## Debugging
 
 ```bash
 vi main.cpp
@@ -58,12 +60,12 @@ vi main.cpp
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
 3. Input `a.out`
-4.  Stop at Breakpoint
+4. Stop at Breakpoint
 5. `F10`: Step over
 6. `F5`: Continue
 7. Exit Debug
 
-# Linting
+## Linting
 
 ```bash
 vi bad.cpp
@@ -78,7 +80,7 @@ void foo(int x) {
 }
 ```
 
-Show the trouble window *(`leader x x`)*.
+Show the trouble window _(`leader x x`)_.
 
 ```bash
 # Optional
@@ -90,7 +92,7 @@ Linter can change settings by your own custom .cfg file.
 
 See Also : **[cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file)**
 
-# Formatting
+## Formatting
 
 ```bash
 vi .clang-format

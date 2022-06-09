@@ -1,6 +1,6 @@
-There are also plugins that setup lsp on their own, such as [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim), [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
+# neovim Language Servers
 
-(in which case uninstall the lsp from [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer))
+List of Language Server I use.
 
 - asm_lsp (assembly-gas, assembly-nasm, assembly-go)
 - awk_ls
@@ -22,7 +22,6 @@ There are also plugins that setup lsp on their own, such as [rust-tools.nvim](ht
 - lemminx (xml)
 - omnisharp (c#)
 - prismals
-- prosemd_lsp (markdown)
 - pyright (python)
 - rust_analyzer
 - solargraph (ruby)
@@ -31,3 +30,10 @@ There are also plugins that setup lsp on their own, such as [rust-tools.nvim](ht
 - tsserver (typescript, javascript)
 - vuels
 - yamlls
+- zk (markdown)
+
+There are also plugins that setup lsp on their own, such as
+[rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim),
+[nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
+
+In which case uninstall the language Server from [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer).

@@ -1,10 +1,12 @@
-# Preparation
+# neovim Java Spring Boot
+
+## Preparation
 
 Please complete the following tasks:
 
 [neovim Java](https://github.com/Lamtea/dotfiles/wiki/neovim-java)
 
-# How to execute
+## How to execute
 
 ```bash
 # Terminal 1
@@ -21,7 +23,7 @@ curl 'http://localhost:8080/greeting?name=hoge'
 
 `C-c` in Terminal 1.
 
-# Debugging
+## Debugging
 
 ```bash
 # Terminal 1
@@ -47,7 +49,7 @@ curl 'http://localhost:8080/greeting?name=hoge'
   {"id":1,"content":"Hello, hoge!"}
 ```
 
-1. `F4`: Disconnect 
-2. `space u`:  Close dapui
+1. `F4`: Disconnect
+2. `space u`: Close dapui
 
 _(also `F5`-> `Terminate session`)_
