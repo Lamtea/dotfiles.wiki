@@ -77,9 +77,9 @@ Show the trouble window *(`leader x x`)*.
 
 See: **[omnisharp-roslyn - Configuration](https://github.com/OmniSharp/omnisharp-roslyn#configuration)**.
 
-See: **[roslyn-analyzers](https://github.com/dotnet/roslyn-analyzers)**.
+See  also: **[roslyn-analyzers](https://github.com/dotnet/roslyn-analyzers)**.
 
-See: **[Microsoft - Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview)**.
+See also: **[Microsoft - Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview)**.
 
 # Formatting
 
@@ -106,3 +106,9 @@ dotnet format
 ```
 
 See: **[Microsoft - editorconfig](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/configuration-files#editorconfig)**.
+
+See also: **[Roslyn team's editorconfig](https://github.com/dotnet/roslyn/blob/main/.editorconfig)**.
+
+# Additional Information
+
+See: [StyleCopAnalyzers](https://github.com/DotNetAnalyzers/StyleCopAnalyzers)
