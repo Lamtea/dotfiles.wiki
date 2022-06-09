@@ -11,6 +11,15 @@ Please complete the following tasks:
 ```bash
 mkdir hello-poetry
 cd hello-poetry
+```
+
+```bash
+# Optional
+# You can keep the version of pyenv.
+pyenv local <your version>
+```
+
+```bash
 poetry init
     Package name [hello-poetry]:
     Version [0.1.0]:
@@ -32,11 +41,11 @@ vi pyproject.toml
 # Add
 # It can be set during 'poetry init'.
 [tool.poetry.dev-dependencies]
-black = "^22.3.0"
-debugpy = "^1.6.0"
-flake8 = "^4.0.1"
-isort = "^5.10.1"
-pytest = "^7.1.2"
+black = "^<your version>"
+debugpy = "^<your version>"
+flake8 = "^<your version>"
+isort = "^<your version>"
+pytest = "^<your version>"
 
 # Add
 [tool.isort]
@@ -44,7 +53,7 @@ profile = "black"
 ```
 
 ```bash
-vi tox.ini 
+vi tox.ini
 ```
 
 ```ini
@@ -106,4 +115,15 @@ poetry run python main.py
 
 ## Debugging
 
-See: [neovim Python - Debugging](https://github.com/Lamtea/dotfiles/wiki/neovim-Python#debugging)
+The same as the following:
+
+[neovim Python - Debugging](https://github.com/Lamtea/dotfiles/wiki/neovim-Python#debugging)
+
+## Linting & Formatting
+
+```bash
+# Use the version installed by poetry on the command line
+poetry run flake8
+poetry run black .
+poetry run isort .
+```
