@@ -23,7 +23,7 @@
 | Java               | [neovim Java](https://github.com/Lamtea/dotfiles/wiki/neovim-java)                         |
 | Java Spring Boot   | [neovim Java Spring Boot](https://github.com/Lamtea/dotfiles/wiki/neovim-java-spring-boot) |
 | C#                 | [neovim C#](https://github.com/Lamtea/dotfiles/wiki/neovim-csharp)                         |
-| Python             |                                                                                            |
+| Python             | [neovim Python](https://github.com/Lamtea/dotfiles/wiki/neovim-python)                     |
 | Python Poetry      |                                                                                            |
 | Ruby               |                                                                                            |
 | Ruby on Rails      |                                                                                            |
