@@ -20,7 +20,7 @@
 | Haskell | [neovim Haskell](https://github.com/Lamtea/dotfiles/wiki/neovim-haskell) |
 | Java | [neovim Java](https://github.com/Lamtea/dotfiles/wiki/neovim-java) |
 | Java Spring Boot | [neovim Java Spring Boot](https://github.com/Lamtea/dotfiles/wiki/neovim-java-spring-boot) |
-| C# | |
+| C# | [neovim C#](https://github.com/Lamtea/dotfiles/wiki/neovim-csharp) |
 | Python | |
 | Python Poetry | |
 | Ruby | |
