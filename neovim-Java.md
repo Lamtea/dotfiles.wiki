@@ -2,7 +2,7 @@
 
 ## Settings
 
-This sample use **[nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls)**.
+This sample use [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
 
 | Category        | Name                        |
 | --------------- | --------------------------- |
@@ -89,11 +89,11 @@ vi app/src/main/java/hello/java/App.java
 
 ## Formatting
 
-**google-java-format** performs formatting in **[Google Java Style Guilde](https://google.github.io/styleguide/javaguide.html)**.
+**google-java-format** performs formatting in [Google Java Style Guilde](https://google.github.io/styleguide/javaguide.html).
 
 AOSP style can also be used.
 
-See: **[google-java-format](https://github.com/google/google-java-format)**.
+See: [google-java-format](https://github.com/google/google-java-format).
 
 ```bash
 # Optional
@@ -148,6 +148,6 @@ gradle build
   its type int is not compatible with its collection's type argument Short
 ```
 
-See: **[gradle-errorprone-plugin](https://github.com/tbroyer/gradle-errorprone-plugin)**.
+See: [gradle-errorprone-plugin](https://github.com/tbroyer/gradle-errorprone-plugin).
 
-See also: **[error-prone](https://github.com/google/error-prone)**.
+See also: [error-prone](https://github.com/google/error-prone).

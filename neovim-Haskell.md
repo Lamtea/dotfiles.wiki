@@ -83,7 +83,7 @@ hlint --refactor --refactor-options='-i' bad.hs
 
 Linter can change settings (e.g. add `.hlint.yaml`).
 
-See Also : **[hlint - Customizing the hints](https://github.com/ndmitchell/hlint/blob/master/README.md#customizing-the-hints)**
+See also: [hlint - Customizing the hints](https://github.com/ndmitchell/hlint/blob/master/README.md#customizing-the-hints).
 
 ## Formatting
 
@@ -108,4 +108,4 @@ vi bad.hs
 fourmolu -i bad.hs
 ```
 
-See Also : **[fourmolu - Configuration](https://github.com/fourmolu/fourmolu#configuration)**
+See also: [fourmolu - Configuration](https://github.com/fourmolu/fourmolu#configuration).

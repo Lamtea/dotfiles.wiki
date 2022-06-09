@@ -88,7 +88,7 @@ cppcheck --enable=all bad.c
 
 Linter can change settings by your own custom .cfg file.
 
-See Also : **[cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file)**
+See also: [cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file).
 
 ## Formatting
 
@@ -113,4 +113,4 @@ vi main.c
 clang-format -i main.c
 ```
 
-See Also : **[clang - Clang-Format Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)**
+See also: [clang - Clang-Format Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html).

@@ -77,7 +77,7 @@ cargo clippy --fix
 
 Linter can change settings (e.g. add `.clippy.toml`).
 
-See Also : **[rust-clippy - Configuration](https://github.com/rust-lang/rust-clippy#configuration)**
+See also: [rust-clippy - Configuration](https://github.com/rust-lang/rust-clippy#configuration).
 
 ## Formatting
 
@@ -101,8 +101,8 @@ vi src/main.rs
 cargo fmt
 ```
 
-See Also : **[rustfmt - Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt)**
+See also: [rustfmt - Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt).
 
 ## Additional Information
 
-See Also: **[rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)**
+See also: [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim).

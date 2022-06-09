@@ -7,9 +7,9 @@
     ![image](https://user-images.githubusercontent.com/48638671/172024692-2a6057ca-8e30-4971-a4d5-aeda5f49dce3.png)
 
     - **Your installed LS** should be working _(works with a specific file type)_
-      - See also: **[plugins/lsp.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/lsp.lua)**
+      - See also: [plugins/lsp.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/lsp.lua)
     - **null-ls** act as local Linter or Formatter _(works with all file types)_
-      - See also: **[plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua)**
+      - See also: [plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua)
     - `ESC`: Close
 
   - Short cut key _(good to look for with WhichKey. e.g. press the `space` or `g` or `leader` key only once)_
@@ -25,7 +25,7 @@
     - `leader l r`: Find references of symbol on cursor _(telescope)_
       - `CR`: Confirm
       - `ESC`: Close
-      - See also: **[plugins/fzf.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/fzf.lua)**
+      - See also: [plugins/fzf.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/fzf.lua)
 
 - Is **Completion** and **Snippet** working?
 
@@ -34,7 +34,7 @@
   - `TAB`, `S-TAB`, `C-n`, `C-p`: Select next/prev item
   - `CR`: Confirm
   - `C-e`: Close
-  - See also: **[plugins/completion.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/completion.lua)**
+  - See also: [plugins/completion.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/completion.lua)
 
 - Is **Linter** working?
 
@@ -81,7 +81,7 @@
     - `F11`: Step into
     - `S-F11`: Step out
     - `space u`: Toggle show/close of dapui _(auto opening/closing)_
-    - See also: **[plugins/dap.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/dap.lua)**
+    - See also: [plugins/dap.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/dap.lua)
 
 - There may be language settings for each file type
-  - See also: **[ftplugin](https://github.com/Lamtea/dotfiles/tree/main/.config/nvim/ftplugin)**
+  - See also: [ftplugin](https://github.com/Lamtea/dotfiles/tree/main/.config/nvim/ftplugin)

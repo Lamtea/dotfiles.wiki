@@ -4,7 +4,7 @@
 
 Please complete the following tasks:
 
-[neovim Java](https://github.com/Lamtea/dotfiles/wiki/neovim-java)
+[neovim Java](https://github.com/Lamtea/dotfiles/wiki/neovim-java).
 
 ## How to execute
 
