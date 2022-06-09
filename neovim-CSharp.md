@@ -75,7 +75,11 @@ public class Bad
 
 Show the trouble window *(`leader x x`)*.
 
-See: [Microsoft - Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview)
+See: **[omnisharp-roslyn - Configuration](https://github.com/OmniSharp/omnisharp-roslyn#configuration)**.
+
+See: **[roslyn-analyzers](https://github.com/dotnet/roslyn-analyzers)**.
+
+See: **[Microsoft - Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview)**.
 
 # Formatting
 
@@ -90,3 +94,11 @@ indent_style = space
 ```
 
 `:w` or `space f`.
+
+```bash
+# Option
+# Also runnable on the command line
+dotnet format
+```
+
+See: **[Microsoft - editorconfig](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/configuration-files#editorconfig)**.
