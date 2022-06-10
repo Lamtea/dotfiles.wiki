@@ -25,7 +25,7 @@
 | C#                 | [neovim C#](https://github.com/Lamtea/dotfiles/wiki/neovim-csharp)                         |
 | Python             | [neovim Python](https://github.com/Lamtea/dotfiles/wiki/neovim-python)                     |
 | Python Poetry      | [neovim Python Poetry](https://github.com/Lamtea/dotfiles/wiki/neovim-python-poetry)       |
-| Ruby               |                                                                                            |
+| Ruby               | [neovim Ruby](https://github.com/Lamtea/dotfiles/wiki/neovim-ruby)                         |
 | Ruby on Rails      |                                                                                            |
 | PHP                |                                                                                            |
 | JavaScript Node.js |                                                                                            |
