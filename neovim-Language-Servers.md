@@ -15,6 +15,7 @@ List of Language Server I use.
 - golangci_lint_ls (go)
 - gopls (go)
 - graphql
+- groovyls
 - hls (haskell)
 - html
 - intelephense (php)
