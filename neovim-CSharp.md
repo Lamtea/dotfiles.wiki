@@ -46,10 +46,10 @@ vi Program.cs
 
 ### .vscode/launch.json
 
-**.vscode/launch.json** is possible to make it by opening a directory in VSCode.
+**.vscode/launch.json** is possible to make it by opening the project root directory in **VSCode**.
 
-[nvim-dap](https://github.com/mfussenegger/nvim-dap) load `.vscode/launch.json` by default.
-And other debug adapters can do the same (need to set up the appropriate `.vscode/launch.json`).
+[nvim-dap](https://github.com/mfussenegger/nvim-dap) load **.vscode/launch.json** by default.
+And other debug adapters can do the same (need to set up the appropriate **.vscode/launch.json**).
 
 ```bash
 mkdir .vscode
