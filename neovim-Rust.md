@@ -2,12 +2,12 @@
 
 ## Settings
 
-| Category        | Name                   |
-| --------------- | ---------------------- |
-| Language Server | rust_analyzer          |
-| Debugger        | lldb-vscode(lldb)      |
-| Linter          | rust_analyzer(clippy)  |
-| Formatter       | rust_analyzer(rustfmt) |
+| Category        | Name                                                                                                                 |
+| --------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Language Server | [rust_analyzer](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#rust_analyzer)     |
+| Debugger        | [lldb-vscode(lldb)](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#ccrust-via-lldb-vscode) |
+| Linter          | rust_analyzer(clippy)                                                                                                |
+| Formatter       | rust_analyzer(rustfmt)                                                                                               |
 
 ```bash
 rustup component add clippy
@@ -77,7 +77,7 @@ cargo clippy --fix
 
 Linter can change settings (e.g. add `.clippy.toml`).
 
-See also: [rust-clippy - Configuration](https://github.com/rust-lang/rust-clippy#configuration).
+See also: [rust-clippy -- Configuration](https://github.com/rust-lang/rust-clippy#configuration).
 
 ## Formatting
 
@@ -101,7 +101,7 @@ vi src/main.rs
 cargo fmt
 ```
 
-See also: [rustfmt - Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt).
+See also: [rustfmt -- Configuring Rustfmt](https://github.com/rust-lang/rustfmt#configuring-rustfmt).
 
 ## Additional Information
 

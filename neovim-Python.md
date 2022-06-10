@@ -2,12 +2,13 @@
 
 ## Settings
 
-| Category        | Name                  |
-| --------------- | --------------------- |
-| Language Server | pyright               |
-| Debugger        | debugpy               |
-| Linter          | null-ls(flake8)       |
-| Formatter       | null-ls(black, isort) |
+| Category        | Name                                                                                                   |
+| --------------- | ------------------------------------------------------------------------------------------------------ |
+| Language Server | [pyright](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#pyright)   |
+| Debugger        | [debugpy](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#python)             |
+| Linter          | [null-ls(flake8)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#flake8) |
+| Formatter       | [null-ls(black)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#black)   |
+| Formatter       | [null-ls(isort)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#isort)   |
 
 ```bash
 # Optional
@@ -73,14 +74,14 @@ flake8
 
 Linter can change settings (e.g. add `tox.ini`).
 
-See: [flake8 - Configuration Locations](https://flake8.pycqa.org/en/latest/user/configuration.html#configuration-locations).
+See: [flake8 -- Configuration Locations](https://flake8.pycqa.org/en/latest/user/configuration.html#configuration-locations).
 
-See also: [flake8-black Configuration](https://github.com/peterjc/flake8-black#configuration)
+See also: [flake8-black -- Configuration](https://github.com/peterjc/flake8-black#configuration)
 
 ## Formatting
 
 ```bash
-vi main.py 
+vi main.py
 ```
 
 ```python
@@ -109,8 +110,8 @@ Formatter can change settings (e.g. add `pyproject.toml`).
 > Black is all about sensible defaults.
 > Applying those defaults will have your code in compliance with many other Black formatted projects.
 
-See: [black - Configuration](https://github.com/psf/black#configuration).
+See: [black -- Configuration](https://github.com/psf/black#configuration).
 
-See: [isort - Config Files](https://pycqa.github.io/isort/docs/configuration/config_files.html)
+See: [isort -- Config Files](https://pycqa.github.io/isort/docs/configuration/config_files.html)
 
-See also: [isort - Black Compatibility](https://pycqa.github.io/isort/docs/configuration/black_compatibility.html)
+See also: [isort -- Black Compatibility](https://pycqa.github.io/isort/docs/configuration/black_compatibility.html)

@@ -2,12 +2,12 @@
 
 ## Settings
 
-| Category        | Name                        |
-| --------------- | --------------------------- |
-| Language Server | omnisharp                   |
-| Debugger        | netcoredbg                  |
-| Linter          | omnisharp(roslyn-analyzers) |
-| Formatter       | omnisharp(dotnet-format)    |
+| Category        | Name                                                                                                     |
+| --------------- | -------------------------------------------------------------------------------------------------------- |
+| Language Server | [omnisharp](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#omnisharp) |
+| Debugger        | [netcoredbg](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#dotnet)            |
+| Linter          | omnisharp(roslyn-analyzers)                                                                              |
+| Formatter       | omnisharp(dotnet-format)                                                                                 |
 
 ```bash
 # Optional
@@ -44,9 +44,12 @@ vi Program.cs
 5. `F10`: Step over
 6. Exit Debug
 
-### launch.json
+### .vscode/launch.json
 
-**launch.json** is possible to make it by opening a directory in VSCode
+**.vscode/launch.json** is possible to make it by opening a directory in VSCode.
+
+[nvim-dap](https://github.com/mfussenegger/nvim-dap) load `.vscode/launch.json` by default.
+And other debug adapters can do the same (need to set up the appropriate `.vscode/launch.json`).
 
 ```bash
 mkdir .vscode
@@ -120,11 +123,11 @@ public class Bad
 
 Show the troule window _(`leader x x`)_.
 
-See: [omnisharp-roslyn - Configuration](https://githu.com/OmniSharp/omnisharp-roslyn#configuration).
+See: [omnisharp-roslyn -- Configuration](https://githu.com/OmniSharp/omnisharp-roslyn#configuration).
 
 See also: [roslyn-analyzers](https://github.com/dotnet/roslyn-analyzers).
 
-See also: [Microsoft - Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview).
+See also: [Microsoft -- Overview of .NET source code analysis](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview).
 
 ## Formatting
 
@@ -150,7 +153,7 @@ vi Bad.cs
 dotnet format
 ```
 
-See: [Microsoft - editorconfig](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/configuration-files#editorconfig).
+See: [Microsoft -- editorconfig](https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/configuration-files#editorconfig).
 
 See also: [Roslyn team's editorconfig](https://github.com/dotnet/roslyn/blob/main/.editorconfig).
 

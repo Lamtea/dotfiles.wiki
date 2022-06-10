@@ -4,12 +4,12 @@
 
 This sample use [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
 
-| Category        | Name                        |
-| --------------- | --------------------------- |
-| Language Server | eclipse.jdt.ls              |
-| Debugger        | eclipse.jdt.ls              |
-| Linter          | gradle-errorprone-plugin    |
-| Formatter       | null-ls(google-java-format) |
+| Category        | Name                                                                                                                              |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Language Server | eclipse.jdt.ls (see: `root_dir` [ftplugin/java.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/ftplugin/java.lua)) |
+| Debugger        | eclipse.jdt.ls                                                                                                                    |
+| Linter          | gradle-errorprone-plugin                                                                                                          |
+| Formatter       | [null-ls(google-java-format)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#google_java_format)    |
 
 ```bash
 # Optional

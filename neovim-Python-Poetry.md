@@ -117,7 +117,7 @@ poetry run python main.py
 
 The same as the following:
 
-[neovim Python - Debugging](https://github.com/Lamtea/dotfiles/wiki/neovim-Python#debugging)
+[neovim Python -- Debugging](https://github.com/Lamtea/dotfiles/wiki/neovim-Python#debugging)
 
 ## Linting & Formatting
 

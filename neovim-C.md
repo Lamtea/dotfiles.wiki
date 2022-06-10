@@ -2,12 +2,12 @@
 
 ## Settings
 
-| Category        | Name                  |
-| --------------- | --------------------- |
-| Language Server | clangd                |
-| Debugger        | lldb-vscode(lldb)     |
-| Linter          | null-ls(cppcheck)     |
-| Formatter       | null-ls(clang-format) |
+| Category        | Name                                                                                                                 |
+| --------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Language Server | [clangd](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#clangd)                   |
+| Debugger        | [lldb-vscode(lldb)](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#ccrust-via-lldb-vscode) |
+| Linter          | [null-ls(cppcheck)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#cppcheck)           |
+| Formatter       | [null-ls(clang-format)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#clang_format)   |
 
 ## Compiling
 
@@ -88,7 +88,7 @@ cppcheck --enable=all bad.c
 
 Linter can change settings by your own custom .cfg file.
 
-See also: [cppcheck - using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file).
+See also: [cppcheck -- using-your-own-custom-cfg-file](https://github.com/danmar/cppcheck/blob/main/man/manual.md#using-your-own-custom-cfg-file).
 
 ## Formatting
 
@@ -113,4 +113,4 @@ vi main.c
 clang-format -i main.c
 ```
 
-See also: [clang - Clang-Format Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html).
+See also: [clang -- Clang-Format Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html).

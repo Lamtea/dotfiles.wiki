@@ -2,12 +2,12 @@
 
 ## Settings
 
-| Category        | Name             |
-| --------------- | ---------------- |
-| Language Server | gopls            |
-| Debugger        | delve            |
-| Linter          | golangci_lint_ls |
-| Formatter       | gopls(gofmt)     |
+| Category        | Name                                                                                                                   |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Language Server | [gopls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#gopls)                       |
+| Debugger        | [delve](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#go-using-delve-directly)              |
+| Linter          | [golangci_lint_ls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#golangci_lint_ls) |
+| Formatter       | gopls(gofmt)                                                                                                           |
 
 ```bash
 # Optional
@@ -95,13 +95,13 @@ golangci-lint run
 
 Linter can change settings (e.g. add `.golangci.yaml`).
 
-See also: [golangcl-lint - Configuration](https://golangci-lint.run/usage/configuration/).
+See also: [golangcl-lint -- Configuration](https://golangci-lint.run/usage/configuration/).
 
 ## Formatting
 
 **gofmt** is no configuration options.
 
-See: [GitHub - go issue](https://github.com/golang/go/issues/40028).
+See: [GitHub -- go issue](https://github.com/golang/go/issues/40028).
 
 ## Additional Information
 

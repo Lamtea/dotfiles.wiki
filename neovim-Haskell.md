@@ -2,12 +2,12 @@
 
 ## Settings
 
-| Category        | Name                                         |
-| --------------- | -------------------------------------------- |
-| Language Server | hls                                          |
-| Debugger        | haskell-debug-adapter, haskell-dap, ghci-dap |
-| Linter          | hls(hlint), hlint(apply-refact)              |
-| Formatter       | hls(fourmolu)                                |
+| Category        | Name                                                                                                                             |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Language Server | [hls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#hls)                                     |
+| Debugger        | [haskell-debug-adapter, haskell-dap, ghci-dap](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#haskell) |
+| Linter          | hls(hlint), hlint(apply-refact)                                                                                                  |
+| Formatter       | hls(fourmolu)                                                                                                                    |
 
 **ghc** and **hls** must match the version that works.
 
@@ -83,7 +83,7 @@ hlint --refactor --refactor-options='-i' bad.hs
 
 Linter can change settings (e.g. add `.hlint.yaml`).
 
-See also: [hlint - Customizing the hints](https://github.com/ndmitchell/hlint/blob/master/README.md#customizing-the-hints).
+See also: [hlint -- Customizing the hints](https://github.com/ndmitchell/hlint/blob/master/README.md#customizing-the-hints).
 
 ## Formatting
 
@@ -108,4 +108,4 @@ vi bad.hs
 fourmolu -i bad.hs
 ```
 
-See also: [fourmolu - Configuration](https://github.com/fourmolu/fourmolu#configuration).
+See also: [fourmolu -- Configuration](https://github.com/fourmolu/fourmolu#configuration).
