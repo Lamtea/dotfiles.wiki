@@ -76,7 +76,7 @@ Linter can change settings (e.g. add `tox.ini`).
 
 See: [flake8 -- Configuration Locations](https://flake8.pycqa.org/en/latest/user/configuration.html#configuration-locations).
 
-See also: [flake8-black -- Configuration](https://github.com/peterjc/flake8-black#configuration)
+See also: [flake8-black -- Configuration](https://github.com/peterjc/flake8-black#configuration).
 
 ## Formatting
 
@@ -112,6 +112,6 @@ Formatter can change settings (e.g. add `pyproject.toml`).
 
 See: [black -- Configuration](https://github.com/psf/black#configuration).
 
-See: [isort -- Config Files](https://pycqa.github.io/isort/docs/configuration/config_files.html)
+See: [isort -- Config Files](https://pycqa.github.io/isort/docs/configuration/config_files.html).
 
-See also: [isort -- Black Compatibility](https://pycqa.github.io/isort/docs/configuration/black_compatibility.html)
+See also: [isort -- Black Compatibility](https://pycqa.github.io/isort/docs/configuration/black_compatibility.html).

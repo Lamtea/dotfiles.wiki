@@ -6,9 +6,11 @@
 
     ![image](https://user-images.githubusercontent.com/48638671/172024692-2a6057ca-8e30-4971-a4d5-aeda5f49dce3.png)
 
-    - **Your installed LS** should be working _(works with a specific file type)_
+    - **Your installed LS** should be working _(works with a specific file type and root pattern)_
+      - Please check the root pattern setting carefully. It will work only if one of the following is true.
+        - e.g. See: [clangd](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#clangd) `root_dir`
       - See also: [plugins/lsp.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/lsp.lua)
-    - **null-ls** act as local Linter or Formatter _(works with all file types)_
+    - **null-ls** act as local Linter or Formatter _(works with all file types, run specific tools for each file type)_
       - See also: [plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua)
     - `ESC`: Close
 

@@ -74,7 +74,7 @@ poetry install
 Why create **.venv**?
 The reason is the following configurations:
 
-[plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua)
+[plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua).
 
 ```lua
 -- e.g. black
@@ -83,7 +83,7 @@ null_ls.builtins.formatting.black.with({
 }),
 ```
 
-[plugins/dap.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/dap.lua)
+[plugins/dap.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/dap.lua).
 
 ```lua
 pythonPath = function()
@@ -117,7 +117,7 @@ poetry run python main.py
 
 The same as the following:
 
-[neovim Python -- Debugging](https://github.com/Lamtea/dotfiles/wiki/neovim-Python#debugging)
+[neovim Python -- Debugging](https://github.com/Lamtea/dotfiles/wiki/neovim-Python#debugging).
 
 ## Linting & Formatting
 
