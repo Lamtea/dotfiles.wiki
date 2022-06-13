@@ -46,18 +46,6 @@ eslint --init
     ✔ Which package manager do you want to use? · npm
 ```
 
-Node packages can be installed locally or not.
-The reason is the following configurations:
-
-[plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua).
-
-```lua
--- e.g. eslint
-null_ls.builtins.diagnostics.eslint.with({
-    prefer_local = "node_modules/bin",
-}),
-```
-
 ```bash
 vi main.js
 ```
@@ -70,6 +58,18 @@ console.log("Hello World!");
 # Optional
 # Run
 node main.js
+```
+
+Node packages can be installed locally or not.
+The reason is the following configurations:
+
+[plugins/null-ls.lua](https://github.com/Lamtea/dotfiles/blob/main/.config/nvim/lua/plugins/null-ls.lua).
+
+```lua
+-- e.g. eslint
+null_ls.builtins.diagnostics.eslint.with({
+    prefer_local = "node_modules/bin",
+}),
 ```
 
 ## Debugging
@@ -116,8 +116,8 @@ vi .prettierrc.js
 
 ```javascript
 module.exports = {
-    singleQuote: true,
-}
+  singleQuote: true,
+};
 ```
 
 ```bash
