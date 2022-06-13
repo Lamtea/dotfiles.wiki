@@ -9,6 +9,13 @@
 | Linter          | [golangci_lint_ls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#golangci_lint_ls) |
 | Formatter       | gopls(gofmt)                                                                                                           |
 
+## Compiling
+
+```bash
+mkdir hello-go
+cd hello-go
+```
+
 ```bash
 # Optional
 # You can keep the version of asdf.
@@ -16,11 +23,7 @@ asdf local golang <your version>
 asdf local golangci-lint <your version>
 ```
 
-## Compiling
-
 ```bash
-mkdir hello-go
-cd hello-go
 go mod init hello-go
 vi main.go
 ```

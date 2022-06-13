@@ -9,17 +9,17 @@
 | Linter & Formatter | solargraph(rubocop)                                                                                        |
 | Linter & Formatter | [null-ls(erb_lint)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#erb_lint) |
 
-```bash
-# Optional
-# You can keep the version of asdf.
-asdf local ruby <your version>
-```
-
 ## Coding
 
 ```bash
 mkdir hello-ruby
 cd hello-ruby
+```
+
+```bash
+# Optional
+# You can keep the version of asdf.
+asdf local ruby <your version>
 ```
 
 ```bash

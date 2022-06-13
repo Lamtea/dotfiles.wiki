@@ -10,6 +10,13 @@
 | Formatter       | [null-ls(black)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#black)   |
 | Formatter       | [null-ls(isort)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#isort)   |
 
+## Coding
+
+```bash
+mkdir hello-python
+cd hello-python
+```
+
 ```bash
 # Optional
 # You can keep the version of pyenv.
@@ -19,11 +26,7 @@ python -m pip install --upgrade pip
 pip install debugpy
 ```
 
-## Coding
-
 ```bash
-mkdir hello-python
-cd hello-python
 vi main.python
 ```
 
