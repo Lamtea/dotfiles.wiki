@@ -9,17 +9,20 @@
 | Linter          | omnisharp(roslyn-analyzers)                                                                              |
 | Formatter       | omnisharp(dotnet-format)                                                                                 |
 
+## Compiling
+
+```bash
+dotnet new console hello-cs
+cd hello-cs
+```
+
 ```bash
 # Optional
 # You can keep the version of asdf(if you want to use .net 6, stay with it).
 asdf local dotnet-core <your version>
 ```
 
-## Compiling
-
 ```bash
-dotnet new console hello-cs
-cd hello-cs
 dotnet build
 ```
 
