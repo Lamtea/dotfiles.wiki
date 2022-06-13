@@ -42,6 +42,8 @@ php -S localhost:8000
 curl 'http://localhost:8000'
 ```
 
+If you try optional, `C-c` in Terminal 1.
+
 ## Debugging
 
 ```bash
@@ -65,6 +67,8 @@ curl 'http://localhost:8000'
 1. Stop at Breakpoint
 2. `F5` : Continue
 3. Exit Debug
+
+`C-c` in Terminal 1.
 
 See also: [vscode-php-debug -- Remote Host Debugging](https://github.com/xdebug/vscode-php-debug#remote-host-debugging)
 
