@@ -27,7 +27,7 @@
 | Python Poetry      | [neovim Python Poetry](https://github.com/Lamtea/dotfiles/wiki/neovim-python-poetry)       |
 | Ruby               | [neovim Ruby](https://github.com/Lamtea/dotfiles/wiki/neovim-ruby)                         |
 | Ruby on Rails      | [neovim Ruby on Rails](https://github.com/Lamtea/dotfiles/wiki/neovim-ruby-on-rails)       |
-| PHP                |                                                                                            |
+| PHP                | [neovim PHP](https://github.com/Lamtea/dotfiles/wiki/neovim-php)                           |
 | JavaScript Node.js |                                                                                            |
 | TypeScript Node.js |                                                                                            |
 | JavaScript Chrome  |                                                                                            |
