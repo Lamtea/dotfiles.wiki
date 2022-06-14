@@ -47,7 +47,7 @@ vi package.json
 ```
 
 ```json
-/* Add */
+// Add
 "scripts": {
     "build": "webpack",
     "start": "webpack-dev-server"
