@@ -216,4 +216,7 @@ Open `http://localhost:8080` in your browser then click add button.
 1. Stop at Breakpoint
 2. `F10`: Step over
 3. `F5`: Continue
-4. Exit Debug
+
+`C-c` in Terminal 1.
+
+1. Exit Debug.
