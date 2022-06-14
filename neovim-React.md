@@ -46,8 +46,9 @@ eslint --init
 vi package.json
 ```
 
+Add
+
 ```json
-// Add
 "scripts": {
     "build": "webpack",
     "start": "webpack-dev-server"
@@ -211,7 +212,7 @@ vi src/sub-component.tsx
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
 
-Open `http://localhost:8080` in your browser then click add button.
+Open `http://localhost:8080` in your browser then click the add button.
 
 1. Stop at Breakpoint
 2. `F10`: Step over
@@ -219,4 +220,4 @@ Open `http://localhost:8080` in your browser then click add button.
 
 `C-c` in Terminal 1.
 
-1. Exit Debug.
+1. Exit Debug
