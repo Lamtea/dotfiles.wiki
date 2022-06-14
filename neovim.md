@@ -30,5 +30,4 @@
 | PHP                | [neovim PHP](https://github.com/Lamtea/dotfiles/wiki/neovim-php)                             |
 | JavaScript Node.js | [neovim Nodejs Javascript](https://github.com/Lamtea/dotfiles/wiki/neovim-nodejs-javascript) |
 | TypeScript Node.js | [neovim Nodejs Typescript](https://github.com/Lamtea/dotfiles/wiki/neovim-nodejs-typescript) |
-| JavaScript Chrome  |                                                                                              |
-| TypeScript React   |                                                                                              |
+| TypeScript React   | [neovim React](https://github.com/Lamtea/dotfiles/wiki/neovim-react)                         |
