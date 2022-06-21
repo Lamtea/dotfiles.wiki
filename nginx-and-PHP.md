@@ -207,22 +207,22 @@ sudo vi /etc/nginx/php_fastcgi.conf
 
 ```conf
 location ~ \.php$ {
-    g# 404
-    gtry_files $fastcgi_script_name = 404;
+    # 404
+    try_files $fastcgi_script_name = 404;
 
-    g# default fastcgi_params
-    ginclude fastcgi_params;
+    # default fastcgi_params
+    include fastcgi_params;
 
-    g# fastcgi settings
-    gfastcgi_pass unix:/run/php-fpm/php-fpm.sock;
-    gfastcgi_index index.php;
-    gfastcgi_buffers 8 16k;
-    gfastcgi_buffer_size 32k;
+    # fastcgi settings
+    fastcgi_pass unix:/run/php-fpm/php-fpm.sock;
+    fastcgi_index index.php;
+    fastcgi_buffers 8 16k;
+    fastcgi_buffer_size 32k;
 
-    g# fastcgi params
-    gfastcgi_param DOCUMENT_ROOT    $realpath_root;
-    gfastcgi_param SCRIPT_FILENAME  $realpath_root$fastcgi_script_name;
-    g#fastcgi_param PHP_ADMIN_VALUE "open_basedir=$base/:/usr/lib/php/:/tmp/";
+    # fastcgi params
+    fastcgi_param DOCUMENT_ROOT    $realpath_root;
+    fastcgi_param SCRIPT_FILENAME  $realpath_root$fastcgi_script_name;
+    #fastcgi_param PHP_ADMIN_VALUE "open_basedir=$base/:/usr/lib/php/:/tmp/";
 }
 ```
 
