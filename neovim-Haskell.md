@@ -11,7 +11,7 @@
 
 **ghc** and **hls** must match the version that works.
 
-You check version of **hls** installed by **nvim-lsp-installer** _(run `:LspInstallInfo` in nvim)_.
+You check version of **hls** installed by **mason** _(run `:Mason` in nvim)_.
 
 ```bash
 ghcup set ghc <your version>

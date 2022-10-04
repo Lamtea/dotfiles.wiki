@@ -2,10 +2,11 @@
 
 ## Introduction
 
-| Item             | Wiki                                                                                     |
-| ---------------- | ---------------------------------------------------------------------------------------- |
-| Plugins          | [neovim Plugins](https://github.com/stars/Lamtea/lists/neovim-plugins)                   |
-| Language Servers | [neovim Language Servers](https://github.com/stars/Lamtea/lists/neovim-language-servers) |
+| Item    | Wiki                                                                    |
+| ------- | ----------------------------------------------------------------------- |
+| Plugins | [neovim Plugins](https://github.com/stars/Lamtea/lists/neovim-plugins)  |
+| LSP     | [neovim LSP](https://github.com/stars/Lamtea/lists/neovim-language-lsp) |
+| DAP     | [neovim DAP](https://github.com/stars/Lamtea/lists/neovim-dap)          |
 
 ## Hello world
 

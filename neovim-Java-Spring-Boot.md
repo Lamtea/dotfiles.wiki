@@ -28,7 +28,13 @@ curl 'http://localhost:8080/greeting?name=hoge'
 ```bash
 # Terminal 1
 cd gs-rest-service/complete
-vi  src/main/java/com/example/restservice/GreetingController.java
+./gradlew bootRun --jvm-debug
+```
+
+```bash
+# Terminal 2
+cd gs-rest-service/complete
+vi src/main/java/com/example/restservice/GreetingController.java
 ```
 
 1. `space C`: Run **JdtRefreshDebugConfig** command
@@ -36,7 +42,7 @@ vi  src/main/java/com/example/restservice/GreetingController.java
 3. `F5`: Start Debug
 
 ```bash
-# Terminal 2
+# Terminal 3
 curl 'http://localhost:8080/greeting?name=hoge'
 ```
 
