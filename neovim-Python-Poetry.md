@@ -69,6 +69,11 @@ extend-ignore =
 ```bash
 poetry config virtualenvs.in-project true
 poetry install
+# For python update
+# poetry env use <your version>
+# poetry run python -V
+# For packages update
+# poetry update
 ```
 
 Why create **.venv**?
@@ -123,7 +128,7 @@ The same as the following:
 
 ```bash
 # Use the version installed by poetry on the command line
-poetry run flake8
+poetry run flake8 main.py
 poetry run black .
 poetry run isort .
 ```
