@@ -18,7 +18,7 @@ cd hello-cs
 
 ```bash
 # Optional
-# You can keep the version of asdf(if you want to use .net 6, stay with it).
+# You can keep the version of asdf.
 asdf local dotnet-core <your version>
 ```
 
@@ -42,7 +42,7 @@ vi Program.cs
 
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
-3. Input `net6.0/hello-cs.dll`
+3. Input `net<your version>/hello-cs.dll`
 4. Stop at Breakpoint
 5. `F10`: Step over
 6. Exit Debug
@@ -68,7 +68,7 @@ vi .vscode/launch.json
       "type": "coreclr",
       "request": "launch",
       "preLaunchTask": "build",
-      "program": "${workspaceFolder}/bin/Debug/net6.0/hello-cs.dll",
+      "program": "${workspaceFolder}/bin/Debug/net<your version>/hello-cs.dll",
       "args": [],
       "cwd": "${workspaceFolder}",
       "console": "internalConsole",
