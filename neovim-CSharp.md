@@ -12,7 +12,7 @@
 ## Compiling
 
 ```bash
-dotnet new console hello-cs
+dotnet new console -o hello-cs
 cd hello-cs
 ```
 
