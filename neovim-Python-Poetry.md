@@ -53,10 +53,14 @@ profile = "black"
 ```
 
 ```bash
+# Optional
+# See below.
 vi tox.ini
 ```
 
 ```ini
+# Optional
+# The following settings are enabled by default(see: plugins/null-ls.lua).
 [flake8]
 # Recommend matching the black line length (default 88),
 # rather than using the flake8 default of 79:
