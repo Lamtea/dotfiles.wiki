@@ -47,7 +47,9 @@ flake8 = "^<your version>"
 isort = "^<your version>"
 pytest = "^<your version>"
 
+# Optional
 # Add
+# The following settings are enabled by default(see: plugins/null-ls.lua).
 [tool.isort]
 profile = "black"
 ```
