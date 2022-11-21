@@ -5,6 +5,7 @@
 | Category        | Name                                                                                                                 |
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | Language Server | [rust_analyzer](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#rust_analyzer)     |
+| Debugger        | [vscode-lldb(codelldb)](<https://github.com/mfussenegger/nvim-dap/wiki/C-C---Rust-(via--codelldb)>)                  |
 | Debugger        | [lldb-vscode(lldb)](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#ccrust-via-lldb-vscode) |
 | Linter          | rust_analyzer(clippy)                                                                                                |
 | Formatter       | rust_analyzer(rustfmt)                                                                                               |
@@ -45,11 +46,12 @@ vi src/main.rs
 
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
-3. Input `target/debug/hello-rust`
-4. Stop at Breakpoint
-5. `F10`: Step over
-6. `F5`: Continue
-7. Exit Debug
+3. Select `Debug (codelldb)` or `Debug (lldb)`
+4. Input `a.out`
+5. Stop at Breakpoint
+6. `F10`: Step over
+7. `F5`: Continue
+8. Exit Debug
 
 ## Linting
 

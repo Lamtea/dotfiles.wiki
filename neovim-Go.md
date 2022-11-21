@@ -5,6 +5,7 @@
 | Category        | Name                                                                                                                   |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Language Server | [gopls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#gopls)                       |
+| Debugger        | [vscode-go](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#go)                               |
 | Debugger        | [delve](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#go-using-delve-directly)              |
 | Linter          | [golangci_lint_ls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#golangci_lint_ls) |
 | Formatter       | gopls(gofmt)                                                                                                           |
@@ -62,7 +63,7 @@ vi main.go
 
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
-3. Select `Debug`
+3. Select `Debug` or `Debug (vscode-go)`
 4. Stop at Breakpoint
 5. `F10`: Step over
 6. `F5`: Continue
