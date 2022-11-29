@@ -2,7 +2,7 @@
 
 ## Introduction
 
-| Item    | Wiki                                                                   |
+| Item    | List                                                                   |
 | ------- | ---------------------------------------------------------------------- |
 | Plugins | [neovim Plugins](https://github.com/stars/Lamtea/lists/neovim-plugins) |
 | LSP     | [neovim LSP](https://github.com/stars/Lamtea/lists/neovim-lsp)         |
