@@ -1,11 +1,11 @@
-# neovim Nodejs Javascript
+# neovim Nodejs JavaScript
 
 ## Settings
 
 | Category        | Name                                                                                                       |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Language Server | [tsserver](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#tsserver)     |
-| Debugger        | [vscode-node-debug2](https://github.com/mfussenegger/nvim-dap/wiki/Debug-Adapter-installation#javascript)  |
+| Debugger        | [vscode-js-debug](https://github.com/microsoft/vscode-js-debug)                                            |
 | Linter          | [null-ls(eslint)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#eslint-1)   |
 | Formatter       | [null-ls(prettier)](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#prettier) |
 
@@ -28,14 +28,14 @@ npm init
     package name: (hello-nodejs)
     version: (1.0.0)
     description:
-    entry point: (main.js)
+    entry point: (index.js)
     test command:
     git repository:
     keywords:
     author:
     license: (ISC)
     Is this OK? (yes)
-eslint --init
+npx eslint --init
     ✔ How would you like to use ESLint? · problems
     ✔ What type of modules does your project use? · esm
     ✔ Which framework does your project use? · none
@@ -74,13 +74,15 @@ null_ls.builtins.diagnostics.eslint.with({
 
 ## Debugging
 
+This sample use [nvim-dap-vscode-js](https://github.com/mxsdev/nvim-dap-vscode-js).
+
 ```bash
 vi main.js
 ```
 
 1. `F9`: Set Breakpoint
 2. `F5`: Start Debug
-3. Select `Launch(node)`
+3. Select `Launch file`
 4. Stop at Breakpoint
 5. `F10`: Step over
 6. Exit Debug
@@ -101,9 +103,9 @@ Show the trouble window _(`leader x x`)_.
 ```bash
 # Optional
 # Also runnable on the command line
-eslint main.js
+npx eslint main.js
 # And fix
-eslint --fix main.js
+npx eslint --fix main.js
 ```
 
 See: [eslint -- Configuration](https://github.com/eslint/eslint#configuration).
@@ -129,7 +131,7 @@ vi main.js
 ```bash
 # Optional
 # Also runnable on the command line
-prettier --write main.js
+npx prettier --write main.js
 ```
 
 See: [prettier -- Configuration](https://github.com/prettier/prettier/blob/main/docs/configuration.md).
