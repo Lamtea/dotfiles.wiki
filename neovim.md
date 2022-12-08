@@ -34,4 +34,4 @@
 | TypeScript Node               | [neovim Nodejs TypeScript](https://github.com/Lamtea/dotfiles/wiki/neovim-nodejs-typescript) |
 | TypeScript Chrome             | [neovim Chrome TypeScript](https://github.com/Lamtea/dotfiles/wiki/neovim-chrome-typescript) |
 | TypeScript React              | [neovim React](https://github.com/Lamtea/dotfiles/wiki/neovim-react)                         |
-| TypeScript React from scratch | [neovim React](https://github.com/Lamtea/dotfiles/wiki/neovim-react-scratch)                 |
+| TypeScript React from scratch | [neovim React from scratch](https://github.com/Lamtea/dotfiles/wiki/neovim-react-scratch)    |
