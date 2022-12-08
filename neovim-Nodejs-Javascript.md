@@ -68,7 +68,7 @@ The reason is the following configurations:
 ```lua
 -- e.g. eslint
 null_ls.builtins.diagnostics.eslint.with({
-    prefer_local = "node_modules/bin",
+    prefer_local = "node_modules/.bin",
 }),
 ```
 
