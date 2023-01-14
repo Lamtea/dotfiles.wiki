@@ -17,7 +17,6 @@ extension=pdo_pgsql
 extension=pgsql
 extension=pdo_sqlite
 extension=sqlite3
-extension=imap
 zend_extension=opcache
 # Optional, For localization
 mbstring.language = Japanese # your locale
