@@ -19,7 +19,7 @@ cd hello-cs
 ```bash
 # Optional
 # You can keep the version of asdf.
-asdf local dotnet-core <your version>
+asdf local dotnet <your version>
 ```
 
 ```bash
