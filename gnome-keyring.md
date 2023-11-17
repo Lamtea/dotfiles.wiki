@@ -27,6 +27,6 @@ make
 See: [Arch Wiki -- VSCode](<https://wiki.archlinux.org/title/Visual_Studio_Code#Git:_ssh_askpass:_exec(/usr/lib/ssh/ssh-askpass):_No_such_file_or_directory>).
 
 ```bash
-paru -S seahorse
+yay -S seahorse
 sudo ln -sf /usr/lib/seahorse/ssh-askpass /usr/lib/ssh/ssh-askpass
 ```
