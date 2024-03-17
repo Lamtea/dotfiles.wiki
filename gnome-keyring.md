@@ -6,20 +6,19 @@ If you haven't SSH Key for GitHub, you should generate it.
 
 See: [Arch Wiki -- SSH Keys](https://wiki.archlinux.org/title/SSH_keys)
 
-See: [GitHub -- Adding a new SSH key to your GitHub account](https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+See: [GitHub -- Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account?tool=cli).
+
+## Setup gcr
+
+```bash
+systemctl --user enable gcr-ssh-agent.socket
+```
 
 ## Add SSH Key
 
 ```bash
 ssh-add ~/.ssh/<your key name>
 ssh-add -L # list ssh keys
-```
-
-## Git Helper
-
-```bash
-cd /usr/share/git/credential/gnome-keyring
-make
 ```
 
 ## for VSCode User
